@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* A plain, slightly dated palette. Greys, off-white, classic link blue. */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 10%;
+    --card: 0 0% 98%;
+    --card-foreground: 0 0% 10%;
+    --primary: 214 60% 35%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 90%;
+    --secondary-foreground: 0 0% 10%;
+    --muted: 0 0% 94%;
+    --muted-foreground: 0 0% 40%;
+    --accent: 48 80% 88%;
+    --accent-foreground: 0 0% 10%;
+    --destructive: 0 60% 40%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 70%;
+    --input: 0 0% 70%;
+    --ring: 214 60% 35%;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  /* Classic underlined blue links. */
+  a {
+    color: #0033aa;
+    text-decoration: underline;
+  }
+  a:visited {
+    color: #551a8b;
+  }
+}
+
+/* A few helpers to lean into the "internal tool, circa 2007" look. */
+@layer components {
+  .retro-titlebar {
+    background: linear-gradient(180deg, #f0f0f0 0%, #d4d0c8 100%);
+    border-bottom: 1px solid #808080;
+  }
+
+  .retro-table {
+    @apply w-full border border-[#999] border-collapse text-[13px];
+  }
+  .retro-table th {
+    background: linear-gradient(180deg, #f5f5f5 0%, #e0e0e0 100%);
+    @apply border border-[#999] px-2 py-1 text-left font-bold;
+  }
+  .retro-table td {
+    @apply border border-[#ccc] px-2 py-1 align-top;
+  }
+  .retro-table tr:nth-child(even) td {
+    background: #f7f7f7;
+  }
+
+  .retro-panel {
+    @apply border border-[#999] bg-card p-3;
+  }
+  .retro-panel-title {
+    background: linear-gradient(180deg, #f5f5f5 0%, #e0e0e0 100%);
+    @apply -mx-3 -mt-3 mb-3 border-b border-[#999] px-3 py-1 font-bold;
+  }
+}
