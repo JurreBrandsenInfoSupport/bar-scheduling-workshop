@@ -60,16 +60,6 @@ export default function HomePage() {
             <p>{bar.roles.join(", ")}</p>
           </div>
           <div>
-            <div className="font-bold">Shift types</div>
-            <ul className="list-disc pl-6">
-              {bar.shiftTypes.map((s) => (
-                <li key={s.type}>
-                  <strong>{s.type}</strong> — {s.description}
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
             <div className="font-bold">Opening hours</div>
             <table className="retro-table mt-1 w-auto">
               <thead>
