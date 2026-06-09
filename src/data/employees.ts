@@ -8,7 +8,7 @@ import type { Employee } from "./types";
 
 export const employees: Employee[] = [
   { id: "e01", name: "Anna de Vries", roles: ["Bartender", "ShiftManager"], contractHours: 38 },
-  { id: "e02", name: "Bram Jansen", roles: ["Bartender"], contractHours: 24 },
+  { id: "e02", name: "Sven Dekker", roles: ["Bartender"], contractHours: 24 },
   { id: "e03", name: "Carlijn Bakker", roles: ["Cook"], contractHours: 32 },
   { id: "e04", name: "Dirk Smit", roles: ["Cook", "Bartender"], contractHours: 16 },
   { id: "e05", name: "Eva Visser", roles: ["Bartender"], contractHours: 12 },

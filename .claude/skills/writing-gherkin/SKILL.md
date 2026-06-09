@@ -27,7 +27,7 @@ Feature: <one capability, e.g. "Availability is respected">
 
 - **One behaviour per scenario.** If you need "and also" in the `Then`, it is
   probably two scenarios.
-- **Concrete over abstract.** "Given Bram is unavailable on Tuesday" beats
+- **Concrete over abstract.** "Given Sven is unavailable on Tuesday" beats
   "Given an unavailable employee."
 - **Name the type of rule.** A hard constraint produces a rejected/invalid
   outcome; a preference produces a *warning* that does not block. Make the
